@@ -1,0 +1,45 @@
+.menu-bar{
+  width:100%;
+
+  height:70px;
+
+  background-color:#ffffff;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:space-between;
+
+  padding:0 30px;
+
+  box-sizing:border-box;
+}
+
+.menu-bar img{
+  width:50px;
+}
+
+.menu-bar ul{
+  display:flex;
+
+  list-style:none;
+
+  gap:20px;
+
+  margin:0;
+
+  padding:0;
+}
+
+.menu-bar li{
+  font-weight:600;
+
+  cursor:pointer;
+
+  transition:.3s;
+}
+
+.menu-bar li:hover{
+  color:#0070d1;
+}

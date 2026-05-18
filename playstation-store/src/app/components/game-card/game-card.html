@@ -1,0 +1,24 @@
+<div class="card-container">
+
+  <img
+    [src]="gameCover()"
+    alt=""
+  >
+
+  <div class="card-body">
+
+    <h3>{{ gameType() }}</h3>
+
+    <p>Play it Now!</p>
+
+  </div>
+
+  <div class="card-footer">
+
+    <span>{{ gameLabel() }}</span>
+
+    <strong>$ {{ gamePrice() }}</strong>
+
+  </div>
+
+</div>
