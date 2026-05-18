@@ -1,0 +1,17 @@
+# Ignorar dependências do Node que estão dentro da subpasta do projeto
+**/node_modules/
+
+# Ignorar pastas de cache do Angular
+**/.angular/
+
+# Ignorar configurações locais do VS Code (opcional)
+**/.vscode/
+
+# Ignorar arquivos de build de produção
+**/dist/
+
+# Arquivos de log do sistema
+.DS_Store
+thumbs.db
+
+plano de ação.odt
