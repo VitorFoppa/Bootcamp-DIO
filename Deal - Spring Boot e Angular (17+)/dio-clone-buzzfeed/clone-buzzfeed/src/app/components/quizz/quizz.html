@@ -1,0 +1,30 @@
+<div class="quizz-container">
+  <header class="quizz-header">
+    <h1>{{ data.title }}</h1>
+  </header>
+
+  @if (!isFinished) {
+    <div class="quizz-questions">
+      <h3>{{ questionSelected.question }}</h3>
+      
+      <div class="quizz-options">
+        @for (option of questionSelected.options; track option.id) {
+          <button (click)="playerChoose(option.alias)" class="btn-option">
+            {{ option.name }}
+          </button>
+        }
+      </div>
+    </div>
+  } 
+  
+  @else {
+    <div class="quizz-results">
+      <h2>O seu resultado é:</h2>
+      <p class="result-text">{{ selectedResult }}</p>
+      
+      <button (click)="restartQuiz()" class="btn-restart">
+        Jogar Novamente
+      </button>
+    </div>
+  }
+</div>

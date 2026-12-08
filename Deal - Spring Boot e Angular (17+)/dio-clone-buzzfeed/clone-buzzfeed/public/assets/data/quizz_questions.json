@@ -1,0 +1,37 @@
+{
+  "title": "Qual herói dos cinemas você seria?",
+  "questions": [
+    {
+      "id": 1,
+      "question": "No final de semana você prefere:",
+      "options": [
+        {"id": 1, "name": "Ficar em casa assistindo séries", "alias": "A"},
+        {"id": 2, "name": "Sair com os amigos para uma aventura", "alias": "B"},
+        {"id": 3, "name": "Estudar ou trabalhar em um projeto novo", "alias": "C"}
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Qual sua maior qualidade?",
+      "options": [
+        {"id": 1, "name": "Lealdade e empatia", "alias": "A"},
+        {"id": 2, "name": "Coragem e determinação", "alias": "B"},
+        {"id": 3, "name": "Inteligência e astúcia", "alias": "C"}
+      ]
+    },
+    {
+      "id": 3,
+      "question": "Diante de um problema complexo, você:",
+      "options": [
+        {"id": 1, "name": "Pede conselhos para quem você confia", "alias": "A"},
+        {"id": 2, "name": "Enfrenta de frente imediatamente", "alias": "B"},
+        {"id": 3, "name": "Analisa estrategicamente antes de agir", "alias": "C"}
+      ]
+    }
+  ],
+  "results": {
+    "A": "Você é o Homem-Aranha! Sempre preocupado com as pessoas ao seu redor e pronto para ajudar o próximo com muita empatia.",
+    "B": "Você é o Thor! Destemido, aventureiro e sempre pronto para encarar qualquer desafio com o peito aberto.",
+    "C": "Você é o Homem de Ferro! Gênio, estrategista e focado em resolver problemas usando sua mente e tecnologia."
+  }
+}

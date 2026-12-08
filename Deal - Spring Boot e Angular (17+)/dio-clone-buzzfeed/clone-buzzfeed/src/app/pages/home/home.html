@@ -1,0 +1,23 @@
+<main class="main-container">
+  <header class="main-header">
+    <h2>BOOTCAMP QUIZZES</h2>
+  </header>
+
+  @if (!isQuizActive) {
+    <section class="quiz-selection">
+      <h2>Escolha um Quiz para jogar:</h2>
+      <div class="grid-quizzes">
+        <app-quizz-card 
+          [title]="quizData.title" 
+          (quizSelected)="startQuiz()">
+        </app-quizz-card>
+      </div>
+    </section>
+  } 
+  
+  @else {
+    <section class="active-quiz">
+      <app-quizz [data]="quizData"></app-quizz>
+    </section>
+  }
+</main>
